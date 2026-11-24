@@ -65,7 +65,7 @@
 - [Connect Shopify to Meilisearch with Kestra](https://www.meilisearch.com/docs/getting_started/integrations/kestra/shopify.md): Backfill and incrementally sync a Shopify product catalog into Meilisearch with Kestra.
 
 - [Capabilities (167 pages)](https://www.meilisearch.com/docs/_llms/capabilities.txt): Capabilities, Full-text search, Hybrid and semantic search, Geo search, Agentic search, Multi-search, Filtering, sorting, and faceting, Personalization, Analytics, Security and tenant tokens, Search Rules, Platform, Indexing.
-- [Reference (150 pages)](https://www.meilisearch.com/docs/_llms/reference.txt): Overview, API Routes, Errors.
+- [Reference (154 pages)](https://www.meilisearch.com/docs/_llms/reference.txt): Overview, API Routes, Errors.
 
 ## Resources
 
@@ -202,6 +202,7 @@
 ### Changelog
 
 - [Changelog](https://www.meilisearch.com/docs/changelog.md): New features and improvements in Meilisearch
+- [Meilisearch v1.58 release notes](https://www.meilisearch.com/docs/changelog/v1.58.md): Released November 23, 2026
 - [Meilisearch v1.57 release notes](https://www.meilisearch.com/docs/changelog/v1.57.md): Released November 16, 2026
 - [Meilisearch v1.56 release notes](https://www.meilisearch.com/docs/changelog/v1.56.md): Released October 26, 2026
 - [Meilisearch v1.55 release notes](https://www.meilisearch.com/docs/changelog/v1.55.md): Released October 12, 2026
@@ -284,7 +285,7 @@
 ## Indexes
 
 - [Capabilities (167 pages)](https://www.meilisearch.com/docs/_llms/capabilities.txt): Capabilities, Full-text search, Hybrid and semantic search, Geo search, Agentic search, Multi-search, Filtering, sorting, and faceting, Personalization, Analytics, Security and tenant tokens, Search Rules, Platform, Indexing.
-- [Reference (150 pages)](https://www.meilisearch.com/docs/_llms/reference.txt): Overview, API Routes, Errors.
+- [Reference (154 pages)](https://www.meilisearch.com/docs/_llms/reference.txt): Overview, API Routes, Errors.
 
 
 This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.
