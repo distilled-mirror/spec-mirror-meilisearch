@@ -65,7 +65,7 @@
 - [Connect Shopify to Meilisearch with Kestra](https://www.meilisearch.com/docs/getting_started/integrations/kestra/shopify.md): Backfill and incrementally sync a Shopify product catalog into Meilisearch with Kestra.
 
 - [Capabilities (167 pages)](https://www.meilisearch.com/docs/_llms/capabilities.txt): Capabilities, Full-text search, Hybrid and semantic search, Geo search, Agentic search, Multi-search, Filtering, sorting, and faceting, Personalization, Analytics, Security and tenant tokens, Search Rules, Platform, Indexing.
-- [Reference (154 pages)](https://www.meilisearch.com/docs/_llms/reference.txt): Overview, API Routes, Errors.
+- [Reference (185 pages)](https://www.meilisearch.com/docs/_llms/reference.txt): Meilisearch API, Meilisearch API Routes, Management API, Management API Routes.
 
 ## Resources
 
@@ -264,8 +264,10 @@
 
 ## OpenAPI Specs
 
-- [meilisearch-openapi-mintlify](/docs/assets/release-assets/meilisearch-openapi-mintlify.json)
+- [meilisearch-openapi-mintlify](/docs/assets/engine-release-assets/meilisearch-openapi-mintlify.json)
+- [meilisearch-cloud-openapi-mintlify](/docs/assets/cloud-assets/meilisearch-cloud-openapi-mintlify.json)
 - [.code-samples.meilisearch](/docs/.code-samples.meilisearch.yaml)
+- [meilisearch-cloud-openapi](/docs/assets/cloud-assets/meilisearch-cloud-openapi.yaml)
 - [books](/docs/assets/datasets/books.json)
 - [crm-chats](/docs/assets/datasets/crm-chats.json)
 - [crm-profiles](/docs/assets/datasets/crm-profiles.json)
@@ -275,7 +277,7 @@
 - [restaurants](/docs/assets/datasets/restaurants.json)
 - [stories](/docs/assets/datasets/stories.json)
 - [videogames](/docs/assets/datasets/videogames.json)
-- [meilisearch-openapi](/docs/assets/release-assets/meilisearch-openapi.json)
+- [meilisearch-openapi](/docs/assets/engine-release-assets/meilisearch-openapi.json)
 - [docs-scraper.config](/docs/docs-scraper.config.json)
 - [package-lock](/docs/package-lock.json)
 - [package](/docs/package.json)
@@ -285,7 +287,7 @@
 ## Indexes
 
 - [Capabilities (167 pages)](https://www.meilisearch.com/docs/_llms/capabilities.txt): Capabilities, Full-text search, Hybrid and semantic search, Geo search, Agentic search, Multi-search, Filtering, sorting, and faceting, Personalization, Analytics, Security and tenant tokens, Search Rules, Platform, Indexing.
-- [Reference (154 pages)](https://www.meilisearch.com/docs/_llms/reference.txt): Overview, API Routes, Errors.
+- [Reference (185 pages)](https://www.meilisearch.com/docs/_llms/reference.txt): Meilisearch API, Meilisearch API Routes, Management API, Management API Routes.
 
 
 This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform.
