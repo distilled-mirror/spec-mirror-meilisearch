@@ -202,6 +202,7 @@
 ### Changelog
 
 - [Changelog](https://www.meilisearch.com/docs/changelog.md): New features and improvements in Meilisearch
+- [Meilisearch v1.59 release notes](https://www.meilisearch.com/docs/changelog/v1.59.md): Released November 30, 2026
 - [Meilisearch v1.58 release notes](https://www.meilisearch.com/docs/changelog/v1.58.md): Released November 23, 2026
 - [Meilisearch v1.57 release notes](https://www.meilisearch.com/docs/changelog/v1.57.md): Released November 16, 2026
 - [Meilisearch v1.56 release notes](https://www.meilisearch.com/docs/changelog/v1.56.md): Released October 26, 2026
