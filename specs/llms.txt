@@ -12,7 +12,7 @@
 
 ### Tools
 
-- [Meilisearch CLI quick start](https://www.meilisearch.com/docs/getting_started/cli.md): Get started with Meilisearch from your terminal using the meili command line tool in 5 minutes.
+- [Meilisearch CLI quick start](https://www.meilisearch.com/docs/getting_started/cli.md): Install meili, start a free Meilisearch Cloud trial with meili trial start, then add and search documents from your terminal or an AI coding agent.
 - [Postman collection for Meilisearch](https://www.meilisearch.com/docs/getting_started/integrations/postman.md): Import Meilisearch's OpenAPI specification into Postman to test and debug the API with a ready-made collection.
 - [Meilisearch Importer](https://www.meilisearch.com/docs/getting_started/integrations/meilisearch_importer.md): Efficiently import large CSV, NDJSON, or JSON datasets into Meilisearch using the official CLI tool.
 
