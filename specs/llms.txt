@@ -66,7 +66,7 @@
 - [Connect Shopify to Meilisearch with Kestra](https://www.meilisearch.com/docs/getting_started/integrations/kestra/shopify.md): Backfill and incrementally sync a Shopify product catalog into Meilisearch with Kestra.
 
 - [Capabilities (168 pages)](https://www.meilisearch.com/docs/_llms/capabilities.txt): Capabilities, Full-text search, Hybrid and semantic search, Geo search, Agentic search, Multi-search, Filtering, sorting, and faceting, Personalization, Analytics, Security and tenant tokens, Search Rules, Platform, Indexing.
-- [Reference (185 pages)](https://www.meilisearch.com/docs/_llms/reference.txt): Meilisearch API, Meilisearch API Routes, Management API, Management API Routes.
+- [Reference (192 pages)](https://www.meilisearch.com/docs/_llms/reference.txt): Meilisearch API, Meilisearch API Routes, Management API, Management API Routes.
 - [Resources (91 pages)](https://www.meilisearch.com/docs/_llms/resources.txt): Comparisons, Migration, Self-hosting, Demos, Under the hood, Other resources.
 
 ## Changelog
@@ -161,7 +161,7 @@
 ## Indexes
 
 - [Capabilities (168 pages)](https://www.meilisearch.com/docs/_llms/capabilities.txt): Capabilities, Full-text search, Hybrid and semantic search, Geo search, Agentic search, Multi-search, Filtering, sorting, and faceting, Personalization, Analytics, Security and tenant tokens, Search Rules, Platform, Indexing.
-- [Reference (185 pages)](https://www.meilisearch.com/docs/_llms/reference.txt): Meilisearch API, Meilisearch API Routes, Management API, Management API Routes.
+- [Reference (192 pages)](https://www.meilisearch.com/docs/_llms/reference.txt): Meilisearch API, Meilisearch API Routes, Management API, Management API Routes.
 - [Resources (91 pages)](https://www.meilisearch.com/docs/_llms/resources.txt): Comparisons, Migration, Self-hosting, Demos, Under the hood, Other resources.
 
 
